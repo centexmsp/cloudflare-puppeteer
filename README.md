@@ -2,6 +2,8 @@
 
 ## Consolidation
 
+Phase 17 on the M5, 2026-12-25 2:22 AM CT. Survivor moved from `~/developer/cloudflare-puppeteer` to `~/cloudflare-puppeteer`. Main is `d8c9b1a0`. One checkout, no worktrees (L1, L3, L4). This repo is a vendor fork. The osint checkout stays. `PLAN.md`, `CHANGELOG.md`, `wiki/HANDOFF.md`, and `wiki/ROADMAP.md` are still absent. Plan: `~/REPO-CONSOLIDATION-PLAN-2026-12-01-r3.md`. Status: `~/backups/r3/STATUS-r3.md`.
+
 Phase 16 on the M5, 2026-12-21 11:14 AM CT. Survivor is `~/developer/cloudflare-puppeteer` on main `ffa32149`. One checkout, no worktrees (L1, L3, L4). This repo is a vendor fork. Main has no product patch beyond the upstream tree. The osint checkout stayed at `ffa32149`. `PLAN.md`, `CHANGELOG.md`, `wiki/HANDOFF.md`, and `wiki/ROADMAP.md` are still absent. Plan: `~/REPO-CONSOLIDATION-PLAN-2026-12-01-r3.md`. Status: `~/backups/r3/STATUS-r3.md`.
 
 This repo is a fork of main puppeteer project. It creates a version of
