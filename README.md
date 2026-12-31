@@ -119,7 +119,7 @@ One checkout at `~/cloudflare-puppeteer`; no worktrees; one task at a time. Bran
 `cloudflare-playwright` is the sibling Cloudflare browser fork. `cloudflare-browser-isolation` is the Browser Isolation Worker.
 
 ## License
-Apache-2.0. The `LICENSE` file is Apache License 2.0. Package licenses are Apache-2.0. GitHub license is Apache-2.0.
+Apache-2.0. The `LICENSE` file is Apache License 2.0. GitHub license is Apache-2.0. Root `package.json` and the published packages `@cloudflare/puppeteer`, `@cloudflare/playwright`, and `@cloudflare/playwright-mcp` declare Apache-2.0. The test and example manifests `packages/puppeteer-cloudflare/tests/package.json`, `packages/playwright-cloudflare/tests/package.json`, `packages/playwright-cloudflare/examples/todomvc/package.json`, and `packages/playwright-cloudflare/examples/stagehand/package.json` declare ISC. `packages/browser-test-runtime/package.json` has no license field.
 
 ## Maintainers
 in81 (owner).
@@ -129,5 +129,5 @@ in81 (owner).
 - [x] Layout table, config names only, testing, security, contributing
 - [x] Standards and rules block with links
 - [x] PLAN.md exists and is linked
-- [x] Related repos: `cloudflare-playwright` already records `cloudflare-puppeteer` in README.md and PLAN.md. `cloudflare-browser-isolation` does not yet record this consumer.
+- [ ] Related repos link back. `cloudflare-playwright` already records `cloudflare-puppeteer` in README.md and PLAN.md. `cloudflare-browser-isolation` does not yet record this consumer.
 - [x] No secrets

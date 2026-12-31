@@ -39,7 +39,7 @@ Puppeteer Core fork that works with Cloudflare Browser Workers. See [README.md](
 - Documented `npm run build` succeeded on 2026-12-30 with Node 22.24.0. Log: `~/backups/r3/p24-puppeteer-build.txt`.
 - Live `wrangler` deploy was not run in this docs pull.
 - Submodules: `submodules/jest` at `b3b4a09e`, `submodules/playwright` at `be480cb5`, `submodules/playwright-mcp` at `c5a2324a`, `submodules/puppeteer` at `b21c17e3`.
-- LICENSE is Apache-2.0. Package licenses are Apache-2.0. GitHub license is Apache-2.0.
+- LICENSE is Apache-2.0. GitHub license is Apache-2.0. Root `package.json` and the published packages `@cloudflare/puppeteer`, `@cloudflare/playwright`, and `@cloudflare/playwright-mcp` declare Apache-2.0. The test and example manifests `packages/puppeteer-cloudflare/tests/package.json`, `packages/playwright-cloudflare/tests/package.json`, `packages/playwright-cloudflare/examples/todomvc/package.json`, and `packages/playwright-cloudflare/examples/stagehand/package.json` declare ISC. `packages/browser-test-runtime/package.json` has no license field.
 
 ## 4. Work orders (current)
 ID format cloudflare-puppeteer-Wn. Priority P1-P5 ([STANDARDS_SSOT.md](https://github.com/centexmsp/repository-restructuring/blob/f0ebfaad69bd227aef20b615ea6bbfe6eacde11b/docs/STANDARDS_SSOT.md#13-work-ordering-standard-mandatory--2026-10-21) section 13). At most one is in progress.
