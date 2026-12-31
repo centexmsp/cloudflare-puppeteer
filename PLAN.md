@@ -40,6 +40,10 @@ Puppeteer Core fork that works with Cloudflare Browser Workers. See [README.md](
 - Live `wrangler` deploy was not run in this docs pull.
 - Submodules: `submodules/jest` at `b3b4a09e`, `submodules/playwright` at `be480cb5`, `submodules/playwright-mcp` at `c5a2324a`, `submodules/puppeteer` at `b21c17e3`.
 - LICENSE is Apache-2.0. GitHub license is Apache-2.0. Root `package.json` and the published packages `@cloudflare/puppeteer`, `@cloudflare/playwright`, and `@cloudflare/playwright-mcp` declare Apache-2.0. The test and example manifests `packages/puppeteer-cloudflare/tests/package.json`, `packages/playwright-cloudflare/tests/package.json`, `packages/playwright-cloudflare/examples/todomvc/package.json`, and `packages/playwright-cloudflare/examples/stagehand/package.json` declare ISC. `packages/browser-test-runtime/package.json` has no license field.
+- 2026-12-30 10:25 PM CT: pull #5 merged at `72a8290b`. PLAN.md and the README standard sections are on main. Checkout `~/cloudflare-puppeteer` equals GitHub main. cloudflare-puppeteer-W2 is done.
+- 2026-12-30 10:25 PM CT: this STEP DOCS pull request records pull #5. The earlier line that calls the PLAN.md and README pull current is retained history.
+- 2026-12-30 10:25 PM CT: the GitHub-read bullet that named #4 as the latest merged pull is retained history. Latest merged pull is #5 at `72a8290b`.
+- 2026-12-30 10:25 PM CT: the Open PRs bullet that called the PLAN.md and README pull the current docs update is retained history. Pull #5 merged. This STEP DOCS pull is the current docs update.
 
 ## 4. Work orders (current)
 ID format cloudflare-puppeteer-Wn. Priority P1-P5 ([STANDARDS_SSOT.md](https://github.com/centexmsp/repository-restructuring/blob/f0ebfaad69bd227aef20b615ea6bbfe6eacde11b/docs/STANDARDS_SSOT.md#13-work-ordering-standard-mandatory--2026-10-21) section 13). At most one is in progress.
@@ -49,12 +53,30 @@ ID format cloudflare-puppeteer-Wn. Priority P1-P5 ([STANDARDS_SSOT.md](https://g
 | cloudflare-puppeteer-W2 | P2 | Add PLAN.md (this file) and bring README to the 2026 template | review | PLAN.md and the README standard sections are on main | r3/m5/docs-p24-cloudflare-puppeteer-plan | none |
 | cloudflare-puppeteer-W1 | P1 | Keep one checkout ~/cloudflare-puppeteer, current on main | queued | git status clean on main, 0 stashes, 0 commits off remote, no other checkout of this repo on disk | none | cloudflare-puppeteer-W2 |
 
+The first work-order table in this section is retained history from the PLAN.md pull. The current work order is the later table in this section.
+
+Current work order after pull #5:
+
+| ID | Priority | Title | State (queued / in progress / review / done) | Acceptance (testable) | Branch / PR | Blocked on |
+|---|---|---|---|---|---|---|
+| cloudflare-puppeteer-W2 | P2 | Add PLAN.md (this file) and bring README to the 2026 template | done | PLAN.md and the README standard sections are on main `72a8290b` | merged #5 | none |
+| cloudflare-puppeteer-W1 | P1 | Keep one checkout ~/cloudflare-puppeteer, current on main | queued | git status clean on main, 0 stashes, 0 commits off remote, no other checkout of this repo on disk | none | none |
+
 ## 5. Pending work (queue, ordered)
 | Pos | ID | Priority | Title | Why now / depends on |
 |---|---|---|---|---|
 | 1 | cloudflare-puppeteer-W2 | P2 | Add PLAN.md (this file) and bring README to the 2026 template | this pull request |
 | 2 | cloudflare-puppeteer-W1 | P1 | Keep one checkout ~/cloudflare-puppeteer, current on main | cloudflare-puppeteer-W2 |
 | 3 | cloudflare-puppeteer-W3 | P3 | Live wrangler deploy stays HITL | in81 |
+
+The first pending-work table in this section is retained history from the PLAN.md pull. The current pending work is the later table in this section.
+
+Current pending work after pull #5, lower priority number first:
+
+| Pos | ID | Priority | Title | Why now / depends on |
+|---|---|---|---|---|
+| 1 | cloudflare-puppeteer-W1 | P1 | Keep one checkout ~/cloudflare-puppeteer, current on main | W2 is done |
+| 2 | cloudflare-puppeteer-W3 | P3 | Live wrangler deploy stays HITL | in81 |
 
 ## 6. Decisions and risks
 - Parallel lanes are retired (one checkout, one task at a time).
@@ -72,5 +94,6 @@ ID format cloudflare-puppeteer-Wn. Priority P1-P5 ([STANDARDS_SSOT.md](https://g
 
 ## 8. Change log of this plan
 - 2026-12-30: created from live repository facts in branch `r3/m5/docs-p24-cloudflare-puppeteer-plan`.
+- 2026-12-30 10:25 PM CT: consolidation phase 24: merged #5; removed none; worktrees left: none. PLAN.md is on main `72a8290b`.
 
 Consolidation links: [STANDARDS_SSOT.md](https://github.com/centexmsp/repository-restructuring/blob/f0ebfaad69bd227aef20b615ea6bbfe6eacde11b/docs/STANDARDS_SSOT.md) (L1), [REPO_HOME_ONE_CHECKOUT_SSOT.md](https://github.com/centexmsp/repository-restructuring/blob/f0ebfaad69bd227aef20b615ea6bbfe6eacde11b/docs/REPO_HOME_ONE_CHECKOUT_SSOT.md) (L3), [cos-workqueue RULES.md](https://github.com/centexmsp/cos-workqueue/blob/1773baaff3abee5d5c6d59b09b9035d498dae5ca/RULES.md) (L4), catalog row [CENTEXMSP_GITHUB_ACCOUNT_REPO_CATALOG_SSOT.md](https://github.com/centexmsp/repository-restructuring/blob/f0ebfaad69bd227aef20b615ea6bbfe6eacde11b/docs/CENTEXMSP_GITHUB_ACCOUNT_REPO_CATALOG_SSOT.md#3-full-roster) section 3, row `cloudflare-puppeteer`.

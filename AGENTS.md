@@ -7,3 +7,5 @@ Stop when the task is done. Stop on an unexpected git state. Do not push to `mai
 Phase 16 on the M5, 2026-12-21 11:14 AM CT. This checkout is on main `ffa32149`. This repo is a vendor fork. The osint checkout stayed. `PLAN.md` is still absent.
 
 Phase 24 on the M5, 2026-12-30. This pull request adds `PLAN.md` and the README standard sections. The Phase 16 sentence that says `PLAN.md` is still absent is retained history.
+
+Phase 24 on the M5, 2026-12-30 10:25 PM CT. Pull #5 merged at `72a8290b`. `PLAN.md` is on main. The earlier Phase 24 sentence that says this pull request adds `PLAN.md` is retained history.
