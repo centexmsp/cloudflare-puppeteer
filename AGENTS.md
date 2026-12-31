@@ -9,3 +9,5 @@ Phase 16 on the M5, 2026-12-21 11:14 AM CT. This checkout is on main `ffa32149`.
 Phase 24 on the M5, 2026-12-30. This pull request adds `PLAN.md` and the README standard sections. The Phase 16 sentence that says `PLAN.md` is still absent is retained history.
 
 Phase 24 on the M5, 2026-12-30 10:25 PM CT. Pull #5 merged at `72a8290b`. `PLAN.md` is on main. The earlier Phase 24 sentence that says this pull request adds `PLAN.md` is retained history.
+
+Phase 24 on the M5, 2026-12-30 10:31 PM CT. Pull #6 merged at `107a36b8`. STEP DOCS is on main. The 10:25 PM CT sentence that records pull #5 is retained history.

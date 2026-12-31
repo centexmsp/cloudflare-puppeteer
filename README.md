@@ -6,6 +6,8 @@ Phase 24 on the M5, 2026-12-30. This pull request adds `PLAN.md` and the README 
 
 Phase 24 on the M5, 2026-12-30 10:25 PM CT. consolidation phase 24: merged #4 and #5; removed none; worktrees left: none. Main is `72a8290b`. `PLAN.md` is on main. This STEP DOCS pull records that merge. The earlier Phase 24 paragraph that says this pull request adds `PLAN.md` is retained history from the PLAN.md pull.
 
+Phase 24 on the M5, 2026-12-30 10:31 PM CT. consolidation phase 24: merged #4, #5, and #6; removed none; worktrees left: none. Main is `107a36b8`. `PLAN.md` is on main. The 10:25 PM CT paragraph that says this STEP DOCS pull records the pull #5 merge is retained history. This follow-up docs pull records pull #6.
+
 Phase 17 on the M5, 2026-12-25 2:22 AM CT. Survivor moved from `~/developer/cloudflare-puppeteer` to `~/cloudflare-puppeteer`. Main is `d8c9b1a0`. One checkout, no worktrees (L1, L3, L4). This repo is a vendor fork. The osint checkout stays. `PLAN.md`, `CHANGELOG.md`, `wiki/HANDOFF.md`, and `wiki/ROADMAP.md` are still absent. Plan: `~/REPO-CONSOLIDATION-PLAN-2026-12-01-r3.md`. Status: `~/backups/r3/STATUS-r3.md`.
 
 Phase 16 on the M5, 2026-12-21 11:14 AM CT. Survivor is `~/developer/cloudflare-puppeteer` on main `ffa32149`. One checkout, no worktrees (L1, L3, L4). This repo is a vendor fork. Main has no product patch beyond the upstream tree. The osint checkout stayed at `ffa32149`. `PLAN.md`, `CHANGELOG.md`, `wiki/HANDOFF.md`, and `wiki/ROADMAP.md` are still absent. Plan: `~/REPO-CONSOLIDATION-PLAN-2026-12-01-r3.md`. Status: `~/backups/r3/STATUS-r3.md`.
