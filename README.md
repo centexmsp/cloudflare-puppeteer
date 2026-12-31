@@ -131,4 +131,5 @@ in81 (owner).
 - [x] PLAN.md exists and is linked
 - [ ] Related repos link back (the sibling fork and Browser Isolation Worker are recorded here; those repos do not yet record this consumer)
 - [x] Related repos: `cloudflare-playwright` already records `cloudflare-puppeteer` in README.md and PLAN.md. `cloudflare-browser-isolation` does not yet record this consumer.
+- The unchecked related-repos checklist line is retained history. The checked line above it is the current backlink fact.
 - [x] No secrets
