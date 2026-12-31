@@ -30,6 +30,7 @@ Puppeteer Core fork that works with Cloudflare Browser Workers. See [README.md](
 - CI: `.github/workflows` holds the fork test, smoke, lockfile, and publish workflows. Hosted checks on this fork are active. Program hosted Actions stay frozen. Local merge evidence applies.
 - Open PRs: this PLAN.md and README pull request adds these files.
 - 2026-12-30 GitHub read: no open pull request. Latest merged pull is #4 at `824ef5fc`.
+- 2026-12-30: the GitHub-read bullet was taken before this pull request was opened. This PLAN.md and README pull is the current docs update.
 - Local-only work on the M5: 0 commits on no remote, 0 stashes.
 - Untracked `.cursor/hooks/logs/policy-events.jsonl` stays on disk. Pull #4 ignores `.cursor/hooks/logs/`.
 - This repo is a fork of `cloudflare/browser-run`. GitHub `isFork` is true. Parent is `cloudflare/browser-run`. The upstream remote is `https://github.com/cloudflare/puppeteer.git`. After pull #3, origin/main is 9 commits ahead of upstream/main `671fac9a` and 0 behind.
